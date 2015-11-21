@@ -1,12 +1,12 @@
 ### Overview of pieces and how they differ form traditional chess pieces
 Each piece has the ability to move according to the rules of traditional chess, either by jumping to squares or sliding across them. Pieces may also be captured similarly to traditional chess by having the capturing piece move to the same square as the piece to be captured, with the exception of `gun` pieces, which capture from afar, and `bomb` pieces which also capture adjacent squares.
 
-The following pieces are provided with movement notation and additional notes.
+The following pieces are provided with [movement notation](https://github.com/Mattykins/chess/wiki/Notation) and additional notes.
 
 | Piece | Movement | Type | Misc |
 |-------|----------|------|------|
 | Timekeeper | `1(1/1)` | `default` | Rolls back clock after ply. |
-| Bloodlust | `1(1/1), 1(1/0)` | `default` | `a` movement increments with each capture. |
+| Bloodlust | `1(1/1), 1(1/0)` | `default` | [a](https://github.com/Mattykins/chess/wiki/Notation#movement) movement increments with each capture. |
 | Giant | `1(1/0)` | `default` | Occupies four squares. |
 | Bomber | `2(1/0)o, 2(1/1)o` | `default` | Captures pieces by detonating 1 square radius. |
 | Magnet | `1(1/1)` | `default` | No enemy piece can move within 1 square radius. |
