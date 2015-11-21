@@ -48,3 +48,4 @@ Every piece in standard chess captures opponent pieces by landing on them. This 
 - `default` - Captures piece by landing on it.
 - `locust` - Captures piece by leaping over it.
 - `gun` - Captures piece from a distance, without moving from its original position.
+- `bomb` - Captures all adjacent pieces when activated, *including itself*.
