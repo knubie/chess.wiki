@@ -1,0 +1,23 @@
+The following pieces are provided with movement notation and additional notes.
+
+| Piece | Movement | Type | Misc |
+|-------|----------|------|------|
+| Timekeeper | `1(1/1)` | `default` | Rolls back clock after ply. |
+| Bloodlust | `1(1/1), 1(1/0)` | `default` | `a` movement increments with each capture. |
+| Giant | `1(1/0)` | `default` | Occupies four squares. |
+| Bomber | `2(1/0)o, 2(1/1)o` | `default` | Captures pieces by detonating 1 square radius. |
+| Magnet | `1(1/1)` | `default` | No enemy piece can move within 1 square radius. |
+| Cannon | `1(1/0)o, n(1/1)c, n(1/0)c` | `gun` | |
+| Wall | `0(0/0)` | `default` | Cannot be captured. |
+| Teleporter | `1(1/0), 1(1/1)` | `default` | May swap places with any friendly piece, or enemy adjacent piece. |
+| Bouncer | `n(1/1)` | `default` | May bounce off the edges at 90 degree angles. |
+| Killer | `n(1/1)c, n(1/0)c` | `default` | |
+| Zebra | `1(2/3)` | `default` | |
+| Warlord | `2(1/1), 2(1/0)` | `default` `royal` | |
+| Princess | `2(1/1), 2(1/0)` | `default` | |
+| Archbishop | `1(1/2), 1(1/1)` | `default` | |
+| Paladin | `2(1/2)` | `default` | |
+| Shapeshifter | `1(1/0)>, 1(1/1)>` | `default` | Transforms into whatever piece it captures |
+| Squire | `1(1/0)` | 'default` | May move to squares already occupied by friendly piece. |
+| Royal Knight | `1(1/2), 1(1/1), 1(1/0)` | `default` | |
+| Enlightened | `n(1/1)` | `default` | Can move across the edges of the board like in asteroids. |
