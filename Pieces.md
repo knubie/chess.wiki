@@ -6,7 +6,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Piece | Movement | Type | Misc |
 |-------|----------|------|------|
 | Timekeeper | `1(1/1)` | `default` | Rolls back clock after ply. |
-| Bloodlust | `1(1/1), 1(1/0)` | `default` | [a](https://github.com/Mattykins/chess/wiki/Notation#movement) movement increments with each capture. |
+| Bloodlust | `1(1/1), 1(1/0)` | `default` | `[a](https://github.com/Mattykins/chess/wiki/Notation#movement)` movement increments with each capture. |
 | Giant | `1(1/0)` | `default` | Occupies four squares. |
 | Bomber | `2(1/0)o, 2(1/1)o` | `default` | Captures pieces by detonating 1 square radius. |
 | Magnet | `1(1/1)` | `default` | No enemy piece can move within 1 square radius. |
