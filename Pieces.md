@@ -1,3 +1,6 @@
+### Overview of pieces and how they differ form traditional chess pieces
+Each piece has the ability to move according to the rules of traditional chess, either by jumping to squares or sliding across them. Piece may also be captured similarly to traditional chess by having the capturing piece move to the same square as the piece to be captured, with the exception of `cannon` pieces, which capture from afar, and `bomb` pieces which also capture adjacent squares.
+
 The following pieces are provided with movement notation and additional notes.
 
 | Piece | Movement | Type | Misc |
