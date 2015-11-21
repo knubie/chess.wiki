@@ -23,7 +23,7 @@ Where a value of `n` for `a` represents an infinite number of moves. Pieces can 
 | Queen  | `n(1/1), n(1/0)` |
 | King   | `1(1/1), 1(1/0)` |
 
-Some pieces have special conditions attached to their movements:
+Where combined movement types are separated by a comma. Some pieces have special conditions attached to their movements:
 
 - `i` - May only be made on the initial move.
 - `c` - May only be made on a capture.
