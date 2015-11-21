@@ -13,8 +13,8 @@ The standard chess pieces can therefore be described with this notation as such:
 | Piece  | Movement |
 |--------|----------|
 | Knight | `1(1/2)` |
-| Bishop | `n(1/1)` |
-| Rook   | `n(1/0)` |
+| Bishop | `∞(1/1)` |
+| Rook   | `∞(1/0)` |
 
 Pieces can combine movement types as well:
 
