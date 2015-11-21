@@ -18,6 +18,6 @@ The following pieces are provided with movement notation and additional notes.
 | Archbishop | `1(1/2), 1(1/1)` | `default` | |
 | Paladin | `2(1/2)` | `default` | |
 | Shapeshifter | `1(1/0)>, 1(1/1)>` | `default` | Transforms into whatever piece it captures |
-| Squire | `1(1/0)` | 'default` | May move to squares already occupied by friendly piece. |
+| Squire | `1(1/0)` | `default` | May move to squares already occupied by friendly piece. |
 | Royal Knight | `1(1/2), 1(1/1), 1(1/0)` | `default` | |
 | Enlightened | `n(1/1)` | `default` | Can move across the edges of the board like in asteroids. |
