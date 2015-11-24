@@ -28,6 +28,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Alfil | `1(2/2)` | `default` | |
 | Tripper | `1(3/3)` | `default` | |
 | Paladin | `2(1/2)` | `default` | |
+| Zombie | `o>1(1/0), oi>2(1/0), c>1(1/1)` | `default` | Turns enemy pieces it captures into friendly Zombie pieces. |
 | Shapeshifter | `1(1/0)>, 1(1/1)>` | `default` | Transforms into whatever piece it captures |
 | Squire | `1(1/0)` | `default` | May move to squares already occupied by friendly piece. |
 | Royal Knight | `1(1/2), 1(1/1), 1(1/0)` | `default` | |
