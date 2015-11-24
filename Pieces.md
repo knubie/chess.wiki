@@ -19,6 +19,14 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Warlord | `2(1/1), 2(1/0)` | `default` `royal` | |
 | Princess | `2(1/1), 2(1/0)` | `default` | |
 | Archbishop | `1(1/2), 1(1/1)` | `default` | |
+| Empress | `1(1/2), n(1/0)` | `default` | |
+| Sergeant | `o>1(1/1), oi>2(1/1), c>1(1/0)` | `default` | Inverse pawn. |
+| Wazir | `1(1/0)` | `default` | |
+| Dabbaba | `1(2/0)` | `default` | |
+| Ferz | `1(1/1)` | `default` | |
+| Camel | `1(1/3)` | `default` | |
+| Alfil | `1(2/2)` | `default` | |
+| Tripper | `1(3/3)` | `default` | |
 | Paladin | `2(1/2)` | `default` | |
 | Shapeshifter | `1(1/0)>, 1(1/1)>` | `default` | Transforms into whatever piece it captures |
 | Squire | `1(1/0)` | `default` | May move to squares already occupied by friendly piece. |
