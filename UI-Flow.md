@@ -1,12 +1,13 @@
 ```
 Home
 ├╼ New Game
-│  ╰╼ [Game Center Match]
+│  ╰╼ [Game Center Match] ...
 │     ╰╼ Builder
 │        ├╼ Presets?
 │  ┌─────┴──┘
-├╼ Game
+├╼ Game (In-progress)
+│  ...
 ├╼ Shop
 ├╼ Trade
-╰╼ HowToPlay
+╰╼ HowToPlay ...
 ```
