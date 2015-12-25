@@ -34,3 +34,4 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Royal Knight | `1(1/2), 1(1/1), 1(1/0)` | `default` | |
 | Enlightened | `n(1/1)` | `default` | Can move across the edges of the board like in asteroids. |
 | Fortified Knight | `1(1/2)` | `default` | May "defend" for one ply, preventing its capture. |
+| Shadow Mage | ??? | `default` | Creates a "fog of war" effect that hides surrounding pieces. |
