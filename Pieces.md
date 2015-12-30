@@ -35,3 +35,4 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Enlightened | `n(1/1)` | `default` | Can move across the edges of the board like in asteroids. |
 | Fortified Knight | `1(1/2)` | `default` | May "defend" for one ply, preventing its capture. |
 | Shadow Mage | ??? | `default` | Creates a "fog of war" effect that hides surrounding pieces. |
+| Mine | 0(0/0) | | Is invisible to opponent, when captured, detonates and destroys the capturing piece. |
