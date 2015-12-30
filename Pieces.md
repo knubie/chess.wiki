@@ -21,11 +21,11 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Archbishop | `1(1/2), 1(1/1)` | | | |
 | Empress | `1(1/2), n(1/0)` | | | |
 | Sergeant | `o>1(1/1), oi>2(1/1), c>1(1/0)` | | | Inverse pawn. |
-| Wazir | `1(1/0)` | | | |
-| Dabbaba | `1(2/0)` | | | |
-| Ferz | `1(1/1)` | | | |
+| Wazir | `1(1/0)` | | | A minister. |
+| Dabbaba | `1(2/0)` | | | A medieval siege engine. |
+| Ferz | `1(1/1)` | | | A counsellor. |
 | Camel | `1(1/3)` | | | |
-| Alfil | `1(2/2)` | | | |
+| Alfil | `1(2/2)` | | | An Elephant knight. |
 | Tripper | `1(3/3)` | | | |
 | Paladin | `2(1/2)` | | | |
 | Zombie | `o>1(1/0), oi>2(1/0), c>1(1/1)` | | | Turns enemy pieces it captures into friendly Zombie pieces. |
