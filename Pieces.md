@@ -14,7 +14,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Wall | `0(0/0)` | | 5 | Cannot be captured. |
 | Teleporter | `1(1/0), 1(1/1)` | | | May swap places with any friendly piece, or enemy adjacent piece. |
 | Bouncer | `n(1/1)` | | | May bounce off the edges at 90 degree angles. |
-| Killer | `n(1/1)c, n(1/0)c` | | | |
+| Killer | `n(1/1)c, n(1/0)c` | | 3 | |
 | Zebra | `1(2/3)` | | | |
 | Warlord | `2(1/1), 2(1/0)` | `royal` | | |
 | Princess | `2(1/1), 2(1/0)` | | | |
