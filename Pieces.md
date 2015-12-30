@@ -26,6 +26,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Ferz | `1(1/1)` | | 1.5 | A counsellor. |
 | Camel | `1(1/3)` | | | |
 | Alfil | `1(2/2)` | | | An Elephant knight. |
+| Amazon | `n(1/1), n(1/0), 1(1/2) | | 12 | |
 | Tripper | `1(3/3)` | | | |
 | Paladin | `2(1/2)` | | | |
 | Zombie | `o>1(1/0), oi>2(1/0), c>1(1/1)` | | | Turns enemy pieces it captures into friendly Zombie pieces. |
