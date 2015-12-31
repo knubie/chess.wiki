@@ -23,7 +23,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Sergeant | `o>1(1/1), oi>2(1/1), c>1(1/0)` | | | Inverse pawn. |
 | Wazir | `1(1/0)` | | | A minister. |
 | Dabbaba | `1(2/0)` | | | A medieval siege engine. |
-| Ferz | `1(1/1)` | | 1.5 | A counsellor. |
+| Ferz | `1(1/1)` | | 1.5 | A counsellor / Advisor. |
 | Camel | `1(1/3)` | | | |
 | Alfil | `1(2/2)` | | | An Elephant knight. |
 | Amazon | `n(1/1), n(1/0), 1(1/2) | | 12 | |
