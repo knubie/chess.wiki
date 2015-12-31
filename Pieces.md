@@ -20,7 +20,8 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Princess | `2(1/1), 2(1/0)` | | | |
 | Archbishop | `1(1/2), 1(1/1)` | | | |
 | Empress | `1(1/2), n(1/0)` | | | |
-| Sergeant | `o>1(1/1), oi>2(1/1), c>1(1/0)` | | | Inverse pawn. |
+| Berolina | `o>1(1/1), oi>2(1/1), c>1(1/0)` | | | Inverse pawn. |
+| Sergeant | `oi>2(1/0), >1(1/0), >1(1/1)` | | 1.5 | Combines a Pawn an Berolina. |
 | Wazir | `1(1/0)` | | | A minister. |
 | Dabbaba | `1(2/0)` | | | A medieval siege engine. |
 | Ferz | `1(1/1)` | | 1.5 | A counsellor / Advisor. |
