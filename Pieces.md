@@ -47,8 +47,8 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 
 | Piece | Movement | Type | Value | Misc |
 |---|---|---|---|---|
-| Lieutenant | 1(1/1), 1(2/2) | | 3.5 | |
-| Captain | 1(1/0), 1(2/0) | | 3 | |
-| Warlord | 1(1/2), 1(1/1) | | 8 | Similar to an Archbishop. |
-| General | n(1/0), 1(1/1) | | 7 | Moves like a bishop / king compound. |
-| Hoplite | o>1(1/1), oi>1(2/2), c>1(1/0) | | 1 | Similar to Sergeant. |
+| Lieutenant | `1(1/1), 1(2/2)` | | 3.5 | |
+| Captain | `1(1/0), 1(2/0)` | | 3 | |
+| Warlord | `1(1/2), 1(1/1)` | | 8 | Similar to an Archbishop. |
+| General | `n(1/0), 1(1/1)` | | 7 | Moves like a bishop / king compound. |
+| Hoplite | `o>1(1/1), oi>1(2/2), c>1(1/0)` | | 1 | Similar to Sergeant. |
