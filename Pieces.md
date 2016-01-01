@@ -37,6 +37,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Enlightened | `n(1/1)` | | | Can move across the edges of the board like in asteroids. |
 | Fortified Knight | `1(1/2)` | | | May "defend" for one ply, preventing its capture. |
 | Shadow Mage | ??? | | | Creates a "fog of war" effect that hides surrounding pieces. |
+| Shadow Knight | 1(1/2) | | 8 | Is invisible to the opposing player unless one or more of their pieces can legally capture it. |
 | Mine | 0(0/0) | | | Is invisible to opponent, when captured, detonates and destroys the capturing piece. |
 
 ### Spartan Chess
