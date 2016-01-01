@@ -11,7 +11,7 @@ The boards in Fortress comes several conventional sizes:
 
 In addition to conventional boards, there are also special boards with obstacles, etc.
 
-| Board Type | Description |
-|------------|-------------|
-| River      | Has a river running down the middle that certain pieces cannot cross. |
-| Fortress   | Has a fortress on either side of the board that the players king cannot leave. |
+| Board Type | Size | Description |
+|------------|------|-------------|
+| River      | 8x8  | Has a river running down the middle that certain pieces cannot cross. |
+| Fortress   | 8x8  | Has a fortress on either side of the board that the players king cannot leave. |
