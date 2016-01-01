@@ -11,6 +11,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Bomber | `2(1/0)o, 2(1/1)o` | | 5 | Captures pieces by detonating 1 square radius. |
 | Magnet | `1(1/1)` | | | No enemy piece can move within 1 square radius. |
 | Cannon | `1(1/0)o, n(1/0)c` | `ranged` | 12 | |
+| Ranger | `3(1/1)o, 4(1/1)c` | `ranged` | 6 | |
 | Wall | `0(0/0)` | | 5 | Cannot be captured. |
 | Teleporter | `1(1/0), 1(1/1)` | | | May swap places with any friendly piece, or enemy adjacent piece. |
 | Bouncer | `n(1/1)` | | | May bounce off the edges at 90 degree angles. |
