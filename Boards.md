@@ -1,5 +1,5 @@
 ### Board types and sizes
-The boards in Fortress comes several sizes:
+The boards in Fortress comes several conventional sizes:
 
 | Board   | Size  | Points |
 |---------|-------|--------|
@@ -8,3 +8,10 @@ The boards in Fortress comes several sizes:
 | Regular | 8x8   | 42     |
 | Large   | 9x9   | 47     |
 | Epic    | 10x10 | 52     |
+
+In addition to conventional boards, there are also special boards with obstacles, etc.
+
+| Board Type | Description |
+|------------|-------------|
+| River      | Has a river running down the middle that certain pieces cannot cross. |
+| Fortress   | Has a fortress on either side of the board that the players king cannot leave. |
