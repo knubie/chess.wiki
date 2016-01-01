@@ -40,8 +40,8 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Fortified Knight | `1(1/2)` | | | May "defend" for one ply, preventing its capture. |
 | Shadow Mage | ??? | `hidden` | | Creates a "fog of war" effect that hides surrounding pieces. |
 | Shadow Knight | 1(1/2) | `hidden` | 8 | Is invisible to the opposing player unless one or more of their pieces can legally capture it. |
-| Mine | 0(0/0) | | | Is invisible to opponent, when captured, detonates and destroys the capturing piece. |
-| Decoy King | `1(1/1), 1(1/0) | | | Player wins when their Decoy King is captured. |
+| Mine | `0(0/0)` | | | Is invisible to opponent, when captured, detonates and destroys the capturing piece. |
+| Decoy King | `1(1/1), 1(1/0)` | | | Player wins when their Decoy King is captured. |
 
 ### Spartan Chess
 
