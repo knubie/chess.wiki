@@ -41,11 +41,11 @@ Thus the `Pawn`, being the most complicated standard piece, can be described as 
 |-------|---------------------------------|
 | Pawn  | `o>1(1/0), oi>2(1/0), c>1(1/1)` |
 
-## Capturing
+## Piece Attributes
 
-Every piece in standard chess captures opponent pieces by landing on them. This is limited, however, and there are other types of captures we would like to use:
+Some of the pieces in Fortress have zero or more attributes associated with them:
 
-- `default` - Captures piece by landing on it.
-- `locust` - Captures piece by leaping over it.
-- `gun` - Captures piece from a distance, without moving from its original position.
-- `bomb` - Captures all adjacent pieces when it itself is captured.
+- `royal` - All royal pieces on the opposing team must be captured to win. In standard Chess there is only one `royal` piece, the King.
+- `ranged` - Capturing moves are made without moving, that is `ranged` pieces capture from a distance without leaving their square.
+- `invincible` - Cannot be captured, except by exploding pieces.
+- `hidden` - Invisible to the other player except when it is in the sight-line of one of his or her's pieces. That is to say, if a piece on the opposing team can capture a `hidden` piece, it is visible, otherwise it is invisible, except on the first ply.
