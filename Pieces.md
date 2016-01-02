@@ -5,30 +5,31 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 
 | Piece | Movement | Type | Value | Misc |
 |-------|----------|------|-------|------|
-| <ul><li>[ ] Bloodlust </li></ul> | `1(1/1), 1(1/0)` | | 5 | [`a`](https://github.com/Mattykins/chess/wiki/Notation#movement) movement increments with each capture. |
+| <ul><li>[x] Bloodlust </li></ul> | `1(1/1), 1(1/0)` | | 5 | [`a`](https://github.com/Mattykins/chess/wiki/Notation#movement) movement increments with each capture. |
 | <ul><li>[ ] Timekeeper </li></ul> | `1(1/1)` | | | Rolls back clock after ply. |
 | <ul><li>[ ] Giant </li></ul> | `1(1/0)` | | | Occupies four squares. |
-| <ul><li>[ ] Bomber </li></ul> | `2(1/0)o, 2(1/1)o` | | 5 | Captures pieces by detonating 1 square radius. |
+| <ul><li>[x] Bomber </li></ul> | `2(1/0)o, 2(1/1)o` | | 5 | Detonates a one square radius when captured, remove all pieces in the radius, *friendly or otherwise.* |
 | <ul><li>[ ] Magnet </li></ul> | `1(1/1)` | | | No enemy piece can move within 1 square radius. |
-| <ul><li>[ ] Cannon </li></ul> | `1(1/0)o, 5(1/0)cf` | `ranged` | 12 | |
+| <ul><li>[x] Cannon </li></ul> | `1(1/0)o, 5(1/0)cf` | `ranged` | 12 | |
 | <ul><li>[ ] Ranger </li></ul> | `3(1/1)o, 4(1/1)c` | `ranged` | 6 | |
 | <ul><li>[ ] Archer </li></ul> | `2(1/1)o, 2(1/0)o 2(1/0)c` | `ranged` | | |
-| <ul><li>[ ] Wall </li></ul> | `0(0/0)` | `invincible` | 5 | Cannot be captured. |
+| <ul><li>[x] Wall </li></ul> | `0(0/0)` | `invincible` | 5 | Cannot be captured. |
 | <ul><li>[ ] Teleporter </li></ul> | `1(1/0), 1(1/1)` | | | May swap places with any friendly piece, or enemy adjacent piece. |
 | <ul><li>[ ] Bouncer </li></ul> | `n(1/1)` | | | May bounce off the edges at 90 degree angles. |
 | <ul><li>[ ] Killer </li></ul> | `n(1/1)c, n(1/0)c` | | 3 | |
 | <ul><li>[ ] Zebra </li></ul> | `1(2/3)` | | | |
+| <ul><li>[x] Nightrider </li></ul> | `n(1/2)` | | 9 | Leaps like a knight any number of times in the same direction. |
 | <ul><li>[ ] Warlord </li></ul> | `2(1/1), 2(1/0)` | `royal` | 8 | |
 | <ul><li>[ ] Princess </li></ul> | `2(1/1), 2(1/0)` | | | |
-| <ul><li>[ ] Archbishop </li></ul> | `1(1/2), 1(1/1)` | | | |
-| <ul><li>[ ] Empress </li></ul> | `1(1/2), n(1/0)` | | | |
-| <ul><li>[ ] Berolina </li></ul> | `o>1(1/1), oi>2(1/1), c>1(1/0)` | | | Inverse pawn. |
+| <ul><li>[x] Archbishop </li></ul> | `1(1/2), 1(1/1)` | | | |
+| <ul><li>[x] Empress </li></ul> | `1(1/2), n(1/0)` | | | |
+| <ul><li>[x] Berolina </li></ul> | `o>1(1/1), oi>2(1/1), c>1(1/0)` | | | Inverse pawn. |
 | <ul><li>[ ] Sergeant </li></ul> | `oi>2(1/0), >1(1/0), >1(1/1)` | | 1.5 | Combines a Pawn an Berolina. |
-| <ul><li>[ ] Wazir </li></ul> | `1(1/0)` | | | A minister. |
-| <ul><li>[ ] Dabbaba </li></ul> | `1(2/0)` | | | A medieval siege engine. |
-| <ul><li>[ ] Ferz </li></ul> | `1(1/1)` | | 1.5 | A counsellor / Advisor. |
+| <ul><li>[x] Wazir </li></ul> | `1(1/0)` | | | A minister. |
+| <ul><li>[x] Dabbaba </li></ul> | `1(2/0)` | | | A medieval siege engine. |
+| <ul><li>[x] Ferz </li></ul> | `1(1/1)` | | 1.5 | A counsellor / Advisor. |
 | <ul><li>[ ] Camel </li></ul> | `1(1/3)` | | | |
-| <ul><li>[ ] Alfil </li></ul> | `1(2/2)` | | | An Elephant knight. |
+| <ul><li>[x] Alfil </li></ul> | `1(2/2)` | | | An Elephant knight. |
 | <ul><li>[ ] Amazon </li></ul> | `n(1/1), n(1/0), 1(1/2)` | | 12 | Moves like a Queen and Knight. |
 | <ul><li>[ ] Tripper </li></ul> | `1(3/3)` | | | |
 | <ul><li>[ ] Paladin </li></ul> | `2(1/2)` | | | |
