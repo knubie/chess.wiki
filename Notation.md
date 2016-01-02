@@ -49,5 +49,5 @@ Some of the pieces in Fortress have zero or more attributes associated with them
 |-----------|--------|
 | `royal`   | All royal pieces on the opposing team must be captured to win. In standard Chess there is only one `royal` piece, the King. |
 | `ranged`  | Capturing plys are made without moving, that is `ranged` pieces capture from a distance without leaving their square. |
-| `invincible` | Cannot be captured, but can be destroyed. |
+| `invincible` | Cannot be captured, but can be destroyed by e.g. a Bomber. |
 | `hidden`  | Invisible to the other player except when it is in the sight-line of one of his or her's pieces. That is to say, if a piece on the opposing team can capture a `hidden` piece, it is visible, otherwise it is invisible, except on the first ply. |
