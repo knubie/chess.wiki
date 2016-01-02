@@ -3,9 +3,9 @@ Each piece has the ability to move according to the rules of traditional chess, 
 
 The following pieces are provided with [movement notation](https://github.com/Mattykins/chess/wiki/Notation), point value, and abilities.
 
-| Piece | Movement | Type | Value | Misc |
-|-------|----------|------|-------|------|
-| Bloodlust | `1(1/1), 1(1/0)` | | 5 | [`a`](https://github.com/Mattykins/chess/wiki/Notation#movement) movement increments with each capture. |
+| [] | Piece | Movement | Type | Value | Misc |
+|----|-------|----------|------|-------|------|
+| [] | Bloodlust | `1(1/1), 1(1/0)` | | 5 | [`a`](https://github.com/Mattykins/chess/wiki/Notation#movement) movement increments with each capture. |
 | Timekeeper | `1(1/1)` | | | Rolls back clock after ply. |
 | Giant | `1(1/0)` | | | Occupies four squares. |
 | Bomber | `2(1/0)o, 2(1/1)o` | | 5 | Captures pieces by detonating 1 square radius. |
