@@ -15,6 +15,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Archer </li></ul> | `2(1/1)o, 2(1/0)o 2(1/0)c` | `ranged` | | |
 | <ul><li>[x] Wall </li></ul> | `0(0/0)` | `invincible` | 5 | Cannot be captured. |
 | <ul><li>[ ] Teleporter </li></ul> | `1(1/0), 1(1/1)` | | | May move to any open square, or swap places with any friendly piece, or enemy adjacent piece. |
+| <ul><li>[ ] Spider </li></ul> | `n(1/1)` | | | Any pieces within a one square radius of the spider are immobilized and cannot move or otherwise commit any action. |
 | <ul><li>[ ] Bouncer </li></ul> | `n(1/1)` | | | May bounce off the edges at 90 degree angles. |
 | <ul><li>[ ] Killer </li></ul> | `n(1/1)c, n(1/0)c` | | 3 | |
 | <ul><li>[ ] Zebra </li></ul> | `1(2/3)` | | | |
