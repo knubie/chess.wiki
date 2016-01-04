@@ -44,7 +44,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Shadow Knight </li></ul> | 1(1/2) | `hidden` | 8 | Is invisible to the opposing player unless one or more of their pieces can legally capture it. |
 | <ul><li>[ ] Mine </li></ul> | `0(0/0)` | | | Is invisible to opponent, when captured, detonates and destroys the capturing piece. |
 | <ul><li>[ ] Decoy King </li></ul> | `1(1/1), 1(1/0)` | | | Player wins when their Decoy King is captured. |
-| <ul><li>[ ] Decoy King </li></ul> | `0(0/0) | | | Generates 0.1 per turn that can be used to add new pieces. |
+| <ul><li>[ ] Decoy King </li></ul> | `0(0/0)` | | | Generates 0.1 per turn that can be used to add new pieces. |
 
 ### Spartan Chess
 
