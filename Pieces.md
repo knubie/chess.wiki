@@ -20,7 +20,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Killer </li></ul> | `n(1/1)c, n(1/0)c` | | 3 | |
 | <ul><li>[ ] Zebra </li></ul> | `1(2/3)` | | | |
 | <ul><li>[x] Nightrider </li></ul> | `n(1/2)` | | 9 | Leaps like a knight any number of times in the same direction. |
-| <ul><li>[ ] Warlord </li></ul> | `2(1/1), 2(1/0)` | `royal` | 8 | |
+| <ul><li>[x] Warlord </li></ul> | `2(1/1), 2(1/0)` | `royal` | 8 | |
 | <ul><li>[ ] Princess </li></ul> | `2(1/1), 2(1/0)` | | | |
 | <ul><li>[x] Archbishop </li></ul> | `1(1/2), 1(1/1)` | | | |
 | <ul><li>[x] Empress </li></ul> | `1(1/2), n(1/0)` | | | |
