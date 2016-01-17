@@ -35,7 +35,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Tripper </li></ul> | `1(3/3)` | | | |
 | <ul><li>[ ] Paladin </li></ul> | `2(1/2)` | | | |
 | <ul><li>[ ] Zombie </li></ul> | `o>1(1/0), oi>2(1/0), c>1(1/1)` | | | Turns enemy pieces it captures into friendly Zombie pieces. |
-| <ul><li>[ ] Shapeshifter </li></ul> | `1(1/0)>, 1(1/1)>` | | | Transforms into whatever piece it captures |
+| <ul><li>[x] Shapeshifter </li></ul> | `1(1/0)>, 1(1/1)>` | | | Transforms into whatever piece it captures |
 | <ul><li>[ ] Squire </li></ul> | `1(1/0)` | | | May move to squares already occupied by friendly piece. |
 | <ul><li>[ ] Royal Knight </li></ul> | `1(1/2), 1(1/1), 1(1/0)` | | | |
 | <ul><li>[ ] Enlightened </li></ul> | `n(1/1)` | | | Can move across the edges of the board like in asteroids. |
