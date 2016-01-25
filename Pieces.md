@@ -12,7 +12,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Magnet </li></ul> | `1(1/1)` | | | When a piece is moved to a specific square, their closest neighbours at the same rank and column (not diagonal) are repelled if they have the same charge (hence the same colour), and attracted if they have an opposite charge (hence have different colours). A king isn't repelled or attracted, doesn't repel or attract and has a blocking effect on the magnetic field lines |
 | <ul><li>[x] Cannon </li></ul> | `1(1/0)o, 5(1/0)cf` | `ranged` | 12 | |
 | <ul><li>[ ] Ranger </li></ul> | `3(1/1)o, 4(1/1)c` | `ranged` | 6 | |
-| <ul><li>[ ] Archer </li></ul> | `2(1/1)o, 2(1/0)o 2(1/0)c` | `ranged` | | |
+| <ul><li>[x] Archer </li></ul> | `2(1/1)o, 2(1/0)o 2(1/0)c` | `ranged` | | |
 | <ul><li>[x] Wall </li></ul> | `0(0/0)` | `invincible` | 5 | Cannot be captured. |
 | <ul><li>[x] Teleporter </li></ul> | `1(1/0), 1(1/1)` | | | May move to any open square, or swap places with any friendly piece, or enemy adjacent piece. |
 | <ul><li>[ ] Spider </li></ul> | `n(1/1)` | | | Any pieces within a one square radius of the spider are immobilized and cannot move or otherwise commit any action. |
