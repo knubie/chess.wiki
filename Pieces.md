@@ -46,6 +46,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Decoy King </li></ul> | `1(1/1), 1(1/0)` | | | Player wins when their Decoy King is captured. |
 | <ul><li>[ ] Decoy King </li></ul> | `0(0/0)` | | | Generates 0.1 per turn that can be used to add new pieces. |
 | <ul><li>[ ] Archer Pawn </li></ul> | | `ranged` || |
+| <ul><li>[ ] Annointer </li></ul> | | | | Can 'annoint' any other piece, making it royal. |
 
 ### Spartan Chess
 
