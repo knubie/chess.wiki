@@ -50,9 +50,9 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Thief </li></ul> | `` | | | When capturing, the player gains gold equal to the point value of the captured piece minus 1. |
 | <ul><li>[ ] Caravan </li></ul> | `` | | | Pieces can be drafted adjacent to the caravan. |
 
-| Piece | Movement | Type | Value | Misc |
-|-------|----------|------|-------|------|
-| <ul><li>[ ] Sheep Fucker </li></ul> | `` | | | Turns any piece into a pawn. |
+| Card  | Type | Value | Misc |
+|-------|------|-------|------|
+| <ul><li>[ ] Sheep Fucker </li></ul> | | | Turns any piece into a pawn. |
 
 ### Spartan Chess
 
