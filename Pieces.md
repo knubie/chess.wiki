@@ -54,6 +54,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 |-------|------|-------|------|
 | <ul><li>[ ] Sheep Fucker </li></ul> | | | Turns any piece into a pawn. |
 | <ul><li>[ ] Tax </li></ul> | | | Gain 3 gold. |
+| <ul><li>[ ] paaaawn </li></ul> | | | Gain 1gold per pawn |
 
 ### Spartan Chess
 
