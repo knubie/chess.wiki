@@ -53,6 +53,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Card  | Type | Value | Misc |
 |-------|------|-------|------|
 | <ul><li>[ ] Sheep Fucker </li></ul> | | | Turns any piece into a pawn. |
+| <ul><li>[ ] Tax </li></ul> | | | Gain 3 gold. |
 
 ### Spartan Chess
 
