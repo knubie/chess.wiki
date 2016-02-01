@@ -46,7 +46,6 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Decoy King </li></ul> | `1(1/1), 1(1/0)` | | | Player wins when their Decoy King is captured. |
 | <ul><li>[ ] Decoy King </li></ul> | `0(0/0)` | | | Generates 0.1 per turn that can be used to add new pieces. |
 | <ul><li>[ ] Archer Pawn </li></ul> | | `ranged` || |
-| <ul><li>[ ] Annointer </li></ul> | | | | Can 'annoint' any other piece, making it royal. |
 | <ul><li>[ ] Thief </li></ul> | `` | | | When capturing, the player gains gold equal to the point value of the captured piece minus 1. |
 | <ul><li>[ ] Caravan </li></ul> | `` | | | Pieces can be drafted adjacent to the caravan. |
 
@@ -57,7 +56,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] paaaawn </li></ul> | | 0 | Gain 1gold per pawn |
 | <ul><li>[ ] March </li></ul> | | | move all pawns forward one square. |
 | <ul><li>[ ] Mount </li></ul> | | 3 | Choose a piece on the board to add `1(1/2)` movement to. |
-| <ul><li>[ ] Annoint </li></ul> | | 2 | Choose a piece on the board to become royal. |
+| <ul><li>[ ] Annoint </li></ul> | | 2 | Transform any friendly piece into a king. |
 
 
 ### Spartan Chess
