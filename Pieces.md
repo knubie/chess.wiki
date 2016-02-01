@@ -52,11 +52,12 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 
 | Card  | Type | Value | Misc |
 |-------|------|-------|------|
-| <ul><li>[ ] Sheep Fucker </li></ul> | | | Turns any piece into a pawn. |
-| <ul><li>[ ] Tax </li></ul> | | | Gain 3 gold. |
-| <ul><li>[ ] paaaawn </li></ul> | | | Gain 1gold per pawn |
+| <ul><li>[ ] Demotion </li></ul> | | 5 | Turns any piece into a pawn. |
+| <ul><li>[ ] Tax </li></ul> | | 0 | Gain 3 gold. |
+| <ul><li>[ ] paaaawn </li></ul> | | 0 | Gain 1gold per pawn |
 | <ul><li>[ ] March </li></ul> | | | move all pawns forward one square. |
-| <ul><li>[ ] Mount </li></ul> | | | Choose a piece on the board to add `1(1/2)` movement to. |
+| <ul><li>[ ] Mount </li></ul> | | 3 | Choose a piece on the board to add `1(1/2)` movement to. |
+| <ul><li>[ ] Annoint </li></ul> | | 2 | Choose a piece on the board to become royal. |
 
 
 ### Spartan Chess
