@@ -6,6 +6,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Piece | Movement | Type | Value | Misc |
 |-------|----------|------|-------|------|
 | <ul><li>[x] Bloodlust </li></ul> | `1(1/1), 1(1/0)` | | 5 | [`a`](https://github.com/Mattykins/chess/wiki/Notation#movement) movement increments with each capture. |
+| <ul><li>[ ] Absorber </li></ul> | `n(1/1)` | | 5 | Absorbs the movement of whatever piece it captures. |
 | <ul><li>[ ] Timekeeper </li></ul> | `1(1/1)` | | | Rolls back clock after ply. |
 | <ul><li>[ ] Giant </li></ul> | `1(1/0)` | | | Occupies four squares. |
 | <ul><li>[x] Bomber </li></ul> | `2(1/0)o, 2(1/1)o` | | 5 | Detonates a one square radius when captured, remove all pieces in the radius, *friendly or otherwise.* |
