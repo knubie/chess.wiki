@@ -39,7 +39,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[x] Shapeshifter </li></ul> | `1(1/0)>, 1(1/1)>` | | | Transforms into whatever piece it captures |
 | <ul><li>[ ] Squire </li></ul> | `1(1/0)` | | | May move to squares already occupied by friendly piece. |
 | <ul><li>[ ] Royal Knight </li></ul> | `1(1/2), 1(1/1), 1(1/0)` | | | |
-| <ul><li>[ ] Enlightened </li></ul> | `n(1/1)` | | | Can move across the edges of the board like in asteroids. |
+| <ul><li>[ ] Enlightened Bishop</li></ul> | `n(1/1)` | | | Can move across the edges of the board like in asteroids. |
 | <ul><li>[ ] Fortified Knight </li></ul> | `1(1/2)` | | | May "defend" for one ply, preventing its capture. |
 | <ul><li>[ ] Shadow Mage </li></ul> | ??? | `hidden` | | Creates a "fog of war" effect that hides surrounding pieces. |
 | <ul><li>[ ] Shadow Knight </li></ul> | 1(1/2) | `hidden` | 8 | Is invisible to the opposing player unless one or more of their pieces can legally capture it. |
