@@ -57,6 +57,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] March </li></ul> | | | move all pawns forward one square. |
 | <ul><li>[ ] Mount </li></ul> | | 3 | Choose a piece on the board to add `1(1/2)` movement to. |
 | <ul><li>[ ] Annoint </li></ul> | | 2 | Transform any friendly piece into a king. |
+| <ul><li>[ ] Spacetime rift </li></ul> | | 5 | Swap a friendly piece with any non-royal enemy piece. |
 
 
 ### Spartan Chess
