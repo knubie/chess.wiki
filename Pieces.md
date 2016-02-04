@@ -59,6 +59,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Mount </li></ul> | | 3 | Choose a piece on the board to add `1(1/2)` movement to. |
 | <ul><li>[ ] Annoint </li></ul> | | 2 | Transform any friendly piece into a king. |
 | <ul><li>[ ] Spacetime rift </li></ul> | | 5 | Swap a friendly piece with any non-royal enemy piece. |
+| <ul><li>[ ] Refund </li></ul> | | 5 | Trash a card from your hand and gain its equivalent in gold. |
 
 
 ### Spartan Chess
