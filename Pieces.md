@@ -26,6 +26,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[x] Archbishop </li></ul> | `1(1/2), 1(1/1)` | | | |
 | <ul><li>[x] Empress </li></ul> | `1(1/2), n(1/0)` | | | |
 | <ul><li>[x] Berolina </li></ul> | `o>1(1/1), oi>2(1/1), c>1(1/0)` | | | Inverse pawn. |
+| <ul><li>[ ] Yawn </li></ul> | `>1(1/1), <(1/0)` | | 1 | Moves forward diagonally one square, moves backwards one square. |
 | <ul><li>[ ] Sergeant </li></ul> | `oi>2(1/0), >1(1/0), >1(1/1)` | | 1.5 | Combines a Pawn an Berolina. |
 | <ul><li>[x] Wazir </li></ul> | `1(1/0)` | | | A minister. |
 | <ul><li>[x] Dabbaba </li></ul> | `1(2/0)` | | | A medieval siege engine. |
