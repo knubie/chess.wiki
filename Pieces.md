@@ -48,6 +48,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Decoy King </li></ul> | `1(1/1), 1(1/0)` | | | Player wins when their Decoy King is captured. |
 | <ul><li>[ ] Decoy King </li></ul> | `0(0/0)` | | | Generates 0.1 per turn that can be used to add new pieces. |
 | <ul><li>[ ] Archer Pawn </li></ul> | | `ranged` || |
+| <ul><li>[ ] Merchant Pawn </li></ul> | | `ranged` || Battlecry: Draw a card. |
 | <ul><li>[ ] Thief </li></ul> | `` | | | When capturing, the player gains gold equal to the point value of the captured piece minus 1. |
 | <ul><li>[ ] Caravan </li></ul> | `` | | | Pieces can be drafted adjacent to the caravan. |
 |<ul><li>[ ] Guilded </li></ul> | `n(1/1), n(1/0)` | | 3 | Pay one gold per square moved. |
@@ -62,6 +63,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Annoint </li></ul> | | 2 | Transform any friendly piece into a king. |
 | <ul><li>[ ] Spacetime rift </li></ul> | | 5 | Swap a friendly piece with any non-royal enemy piece. |
 | <ul><li>[ ] Refund </li></ul> | | 5 | Trash a card from your hand and gain its equivalent in gold. |
+| <ul><li>[ ] Steal </li></ul> | | 5 | Steal two gold from your opponent. |
 
 
 ### Spartan Chess
