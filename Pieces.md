@@ -50,6 +50,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Archer Pawn </li></ul> | | `ranged` || |
 | <ul><li>[ ] Thief </li></ul> | `` | | | When capturing, the player gains gold equal to the point value of the captured piece minus 1. |
 | <ul><li>[ ] Caravan </li></ul> | `` | | | Pieces can be drafted adjacent to the caravan. |
+|<ul><li>[ ] Guilded </li></ul> | `n(1/1), n(1/0)` | | 3 | Pay one gold per square moved. |
 
 | Card  | Type | Value | Misc |
 |-------|------|-------|------|
