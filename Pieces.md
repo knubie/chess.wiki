@@ -57,11 +57,10 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 |-------|------|-------|------|
 | <ul><li>[ ] Demotion </li></ul> | | 5 | Turns any piece into a pawn. |
 | <ul><li>[ ] Foreign Aid </li></ul> | | 3 | Gain 6 gold. |
-| <ul><li>[ ] paaaawn </li></ul> | | 0 | Gain 1gold per pawn |
-| <ul><li>[ ] March </li></ul> | | | move all pawns forward one square. |
+| <ul><li>[ ] March </li></ul> | | | Move all pawns forward one square unless they are being blocked. |
 | <ul><li>[ ] Mount </li></ul> | | 3 | Choose a piece on the board to add `1(1/2)` movement to. |
 | <ul><li>[ ] Annoint </li></ul> | | 2 | Transform any friendly piece into a king. |
-| <ul><li>[ ] Spacetime rift </li></ul> | | 5 | Swap a friendly piece with any non-royal enemy piece. |
+| <ul><li>[ ] Spacetime rift </li></ul> | | 2 | Swap a friendly piece with any non-royal enemy piece. |
 | <ul><li>[ ] Refund </li></ul> | | 5 | Trash a card from your hand and gain its equivalent in gold. |
 | <ul><li>[ ] Steal </li></ul> | | 5 | Steal two gold from your opponent. |
 
