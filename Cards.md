@@ -3,6 +3,8 @@ Each piece has the ability to move according to the rules of traditional chess, 
 
 The following pieces are provided with [movement notation](https://github.com/Mattykins/chess/wiki/Notation), point value, and abilities.
 
+## Piece Cards
+---
 | Piece | Movement | Type | Value | Misc |
 |-------|----------|------|-------|------|
 | <ul><li>[x] Bloodlust </li></ul> | `1(1/1), 1(1/0)` | | 5 | [`a`](https://github.com/Mattykins/chess/wiki/Notation#movement) movement increments with each capture. |
@@ -53,6 +55,8 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Caravan </li></ul> | `` | | | Pieces can be drafted adjacent to the caravan. |
 |<ul><li>[ ] Guilded </li></ul> | `n(1/1), n(1/0)` | | 3 | Pay one gold per square moved. |
 
+## Action Card
+---
 | Card  | Type | Value | Misc |
 |-------|------|-------|------|
 | <ul><li>[ ] Demotion </li></ul> | | 5 | Turns any piece into a pawn. |
@@ -64,6 +68,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Refund </li></ul> | | 5 | Trash a card from your hand and gain its equivalent in gold. |
 | <ul><li>[ ] Steal </li></ul> | | 5 | Steal two gold from your opponent. |
 | <ul><li>[ ] Deflation </li></ul> | | 5 | Reduce all the points in your hand by one. |
+| <ul><li>[ ] Stallion </li></ul> | | 5 | All friendly knights gain +1 step. |
 
 ### Spartan Chess
 
