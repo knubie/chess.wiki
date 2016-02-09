@@ -60,7 +60,8 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Card  | Type | Value | Misc |
 |-------|------|-------|------|
 | <ul><li>[ ] Demotion </li></ul> | | 5 | Turns any piece into a pawn. |
-| <ul><li>[ ] Foreign Aid </li></ul> | | 3 | Gain 6 gold. |
+| <ul><li>[ ] Foreign Aid </li></ul> | | 2 | Gain 4 gold. |
+| <ul><li>[ ] Foreign Aid 2 </li></ul> | | 3 | Gain 6 gold. |
 | <ul><li>[ ] March </li></ul> | | | Move all pawns forward one square unless they are being blocked. |
 | <ul><li>[ ] Mount </li></ul> | | 3 | Choose a piece on the board to add `1(1/2)` movement to. |
 | <ul><li>[ ] Annoint </li></ul> | | 2 | Transform any friendly piece into a king. |
