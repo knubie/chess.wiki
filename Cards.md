@@ -70,6 +70,8 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Steal </li></ul> | | 3 | Steal two gold from your opponent. |
 | <ul><li>[ ] Deflation </li></ul> | | 5 | Reduce all the points in your hand by one. |
 | <ul><li>[ ] Stallion </li></ul> | | 3 | All friendly knights gain +1 step. |
+| <ul><li>[ ] Perception </li></ul> | | 1 | Draw 3 cards. |
+
 
 ### Spartan Chess
 
