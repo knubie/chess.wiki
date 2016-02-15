@@ -66,7 +66,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Mount </li></ul> | | 3 | Choose a piece on the board to add `1(1/2)` movement to. |
 | <ul><li>[ ] Annoint </li></ul> | | 2 | Transform any friendly piece into a king. |
 | <ul><li>[ ] Spacetime rift </li></ul> | | 2 | Swap a friendly piece with any non-royal enemy piece. |
-| <ul><li>[ ] Refund </li></ul> | | 5 | Trash a card from your hand and gain its equivalent in gold. |
+| <ul><li>[ ] Refund </li></ul> | | 3 | Trash a card from your hand and gain its equivalent in gold. |
 | <ul><li>[ ] Steal </li></ul> | | 3 | Steal two gold from your opponent. |
 | <ul><li>[ ] Deflation </li></ul> | | 5 | Reduce all the points in your hand by one. |
 | <ul><li>[ ] Stallion </li></ul> | | 3 | All friendly knights gain +1 step. |
