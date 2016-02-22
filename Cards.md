@@ -73,7 +73,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Stallion </li></ul> | | 3 | All friendly knights gain +1 step. |
 | <ul><li>[x] Perception </li></ul> | | 1 | Draw 3 cards. |
 | <ul><li>[ ] Aristocrat </li></ul> | | 1 | Gain Gold equal to the amount of cards in hand (excluding this one). |
-
+| <ul><li>[ ] Comeback </li></ul> | | 1 | Gain gold and draw cards equal to the amount of pieces your opponent has *more* than you. |
 
 ### Spartan Chess
 
