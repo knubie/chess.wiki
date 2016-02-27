@@ -55,6 +55,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Caravan </li></ul> | `` | | | Pieces can be drafted adjacent to the caravan. |
 |<ul><li>[ ] Guilded </li></ul> | `n(1/1), n(1/0)` | | 3 | Pay one gold per square moved. |
 |<ul><li>[ ] Troll Princess </li></ul> | `n(1/1), n(1/0)` | | 2 | When drafted, turn any adjacent piece into a frog. |
+|<ul><li>[ ] Martyr </li></ul> | `io2(1/0), o1(1/0) c1(1/1)` | | 2 | Gain 2 gold when this piece is captured. |
 
 ## Action Card
 ---
