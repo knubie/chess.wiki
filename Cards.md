@@ -61,7 +61,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 ---
 | Card  | Type | Value | Misc |
 |-------|------|-------|------|
-| <ul><li>[ ] Demotion </li></ul> | | 5 | Turns any piece into a pawn. |
+| <ul><li>[x] Demotion </li></ul> | | 4 | Turns any piece into a pawn. |
 | <ul><li>[ ] Foreign Aid </li></ul> | | 2 | Gain 4 gold. |
 | <ul><li>[ ] Foreign Aid 2 </li></ul> | | 3 | Gain 6 gold. |
 | <ul><li>[ ] March </li></ul> | | | Move all pawns forward one square unless they are being blocked. |
