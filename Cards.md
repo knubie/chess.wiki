@@ -80,8 +80,8 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[x] Curch and State </li></ul> | | 5 | Add `1(1/0)` to all friendly *Pious* units on the board. |
 | <ul><li>[x] Fortify </li></ul> | | 4 | Make a piece `invincible` for one ply. |
 | <ul><li>[x] Mind Control </li></ul> | | 10 | Take control of an enemy piece. |
-| <ul><li>[ ] Influence </li></ul> | | 3 | Gain +2 plys. |
-| <ul><li>[ ] Master Plan </li></ul> | | 10 | Gain an additional action on your next turn. |
+| <ul><li>[x] Influence </li></ul> | | 3 | Gain +2 plys. |
+| <ul><li>[ ] Master Plan </li></ul> | | 1 | Gain an additional action on your next turn. |
 
 ### Spartan Chess
 
