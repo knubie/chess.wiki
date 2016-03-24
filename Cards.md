@@ -7,7 +7,8 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 ---
 | Piece | Movement | Type | Value | Misc |
 |-------|----------|------|-------|------|
-| <ul><li>[x] Bloodlust </li></ul> | `1(1/1), 1(1/0)` | | 5 | [`a`](https://github.com/Mattykins/chess/wiki/Notation#movement) movement increments with each capture. |
+| <ul><li>[x] Bloodlust </li></ul> | `1(1/1), 1(1/0)` | | 5 | [`a`](https://github.com/Mattykins/chess/wiki/Notation#movement) movement increments with each capture. Can capture friendly pieces. |
+| <ul><li>[ ] Accountant </li></ul> | | 1 | Moves like a pawn. Worth two gold when taxing. |
 | <ul><li>[ ] Absorber </li></ul> | `n(1/1)` | | 5 | Absorbs the movement of whatever piece it captures. |
 | <ul><li>[ ] Timekeeper </li></ul> | `1(1/1)` | | | Rolls back clock after ply. |
 | <ul><li>[ ] Giant </li></ul> | `1(1/0)` | | | Occupies four squares. |
@@ -83,6 +84,9 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[x] Influence </li></ul> | | 1 | Gain an additional action on your next turn. |
 | <ul><li>[ ] Poison </li></ul> | | 1 | Choose a piece to poison. They will die in ten rounds. |
 | <ul><li>[ ] Antidote </li></ul> | | 1 | Remove *Poison* from a piece. |
+| <ul><li>[ ] Pin </li></ul> | | 1 | Pin an opponent's piece. If it moves, draw two card. |
+| <ul><li>[ ] Martyr </li></ul> | | 1 | Place a pawn on any square, it dies on your opponent's next turn. |
+
 
 ### Spartan Chess
 
