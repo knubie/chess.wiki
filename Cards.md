@@ -73,7 +73,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[x] Steal </li></ul> | | 3 | Steal two gold from your opponent. |
 | <ul><li>[ ] Deflation </li></ul> | | 5 | Reduce all the points in your hand by one. |
 | <ul><li>[ ] Stallion </li></ul> | | 3 | All friendly knights gain +1 step. |
-| <ul><li>[x] Perception </li></ul> | | 1 | Draw 3 cards. |
+| <ul><li>[x] Perception </li></ul> | | 0 | Draw 3 cards. |
 | <ul><li>[ ] Aristocrat </li></ul> | | 1 | Gain Gold equal to the amount of cards in hand (excluding this one). |
 | <ul><li>[ ] Comeback </li></ul> | | 1 | Gain gold and draw cards equal to the amount of pieces your opponent has *more* than you. |
 | <ul><li>[ ] Religious Tax </li></ul> | | 1 | Gain one gold for every *Pious* piece on the board. |
