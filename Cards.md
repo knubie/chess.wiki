@@ -70,13 +70,13 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Annoint </li></ul> | | 2 | Transform any friendly piece into a king. |
 | <ul><li>[ ] Spacetime rift </li></ul> | | 2 | Swap a friendly piece with any non-royal enemy piece. |
 | <ul><li>[ ] Refund </li></ul> | | 3 | Trash a card from your hand and gain its equivalent in gold. |
-| <ul><li>[x] Steal </li></ul> | | 3 | Steal two gold from your opponent. |
+| <ul><li>[x] Steal </li></ul> | | 0 | Steal two gold from your opponent. |
 | <ul><li>[ ] Deflation </li></ul> | | 5 | Reduce all the points in your hand by one. |
 | <ul><li>[ ] Stallion </li></ul> | | 3 | All friendly knights gain +1 step. |
 | <ul><li>[x] Perception </li></ul> | | 0 | Draw 3 cards. |
 | <ul><li>[ ] Aristocrat </li></ul> | | 1 | Gain Gold equal to the amount of cards in hand (excluding this one). |
 | <ul><li>[ ] Comeback </li></ul> | | 1 | Gain gold and draw cards equal to the amount of pieces your opponent has *more* than you. |
-| <ul><li>[ ] Religious Tax </li></ul> | | 1 | Gain one gold for every *Pious* piece on the board. |
+| <ul><li>[ ] Religious Tax </li></ul> | | 0 | Gain one gold for every *Pious* piece on the board. |
 | <ul><li>[ ] Coffer Upgrade </li></ul> | | 3 | Raise the max gold by 5. |
 | <ul><li>[x] Curch and State </li></ul> | | 5 | Add `1(1/0)` to all friendly *Pious* units on the board. |
 | <ul><li>[x] Fortify </li></ul> | | 4 | Make a piece `invincible` for one ply. |
