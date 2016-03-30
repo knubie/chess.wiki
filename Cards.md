@@ -8,7 +8,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | Piece | Movement | Type | Value | Misc |
 |-------|----------|------|-------|------|
 | <ul><li>[x] Bloodlust </li></ul> | `1(1/1), 1(1/0)` | | 3 | [`a`](https://github.com/Mattykins/chess/wiki/Notation#movement) movement increments with each capture. Can capture friendly pieces. |
-| <ul><li>[ ] Accountant </li></ul> | | | 3 | Moves like a Wazir. When taxing: +1 gold. |
+| <ul><li>[ ] Accountant </li></ul> | `o1(1/0)` | | 3 | When taxing: +1 gold. |
 | <ul><li>[ ] Absorber </li></ul> | `n(1/1)` | | 5 | Absorbs the movement of whatever piece it captures. |
 | <ul><li>[ ] Timekeeper </li></ul> | `1(1/1)` | | | Rolls back clock after ply. |
 | <ul><li>[ ] Giant </li></ul> | `1(1/0)` | | | Occupies four squares. |
