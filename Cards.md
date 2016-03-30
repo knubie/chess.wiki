@@ -54,7 +54,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Merchant Pawn </li></ul> | | `ranged` || Battlecry: Draw a card. |
 | <ul><li>[x] Thief </li></ul> | `2(1/0), 1(1/1)` | | | When capturing, the player gains gold equal to the point value of the captured piece minus 1. |
 | <ul><li>[ ] Caravan </li></ul> | `` | | | Pieces can be drafted adjacent to the caravan. |
-|<ul><li>[ ] Guilded </li></ul> | `n(1/1), n(1/0)` | | 3 | Pay one gold per square moved. |
+|<ul><li>[ ] Mercenary </li></ul> | `n(1/1), n(1/0)` | | 2 | Pay one gold whenever this piece moves. If you have no gold, you cannot move this piece. |
 |<ul><li>[ ] Troll Princess </li></ul> | `n(1/1), n(1/0)` | | 2 | When drafted, turn any adjacent piece into a frog. |
 |<ul><li>[ ] Martyr </li></ul> | `io2(1/0), o1(1/0) c1(1/1)` | | 2 | Gain 2 gold when this piece is captured. |
 |<ul><li>[ ] Scout </li></ul> | `io2(1/0), o2(1/0) 02(1/1)` | | 1 | Draw one card at the start of your turn if this piece is being attacked. |
