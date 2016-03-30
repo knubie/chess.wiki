@@ -89,6 +89,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Martyr </li></ul> | | 1 | Place a pawn on any square, it dies on your opponent's next turn. |
 | <ul><li>[x] Labor </li></ul> | | 4 | +2 actions. |
 | <ul><li>[ ] Armory </li></ul> | | 3 | Units can now be placed on the first 3 rows. |
+| <ul><li>[ ] Demolition </li></ul> | | 1 | Destroy a building, gain 3 gold. |
 
 
 ### Spartan Chess
