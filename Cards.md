@@ -79,8 +79,8 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Religious Tax </li></ul> | | 0 | Gain one gold for every *Pious* piece on the board. |
 | <ul><li>[x] Coffer Upgrade </li></ul> | | 3 | Raise the max gold by 5. |
 | <ul><li>[x] Curch and State </li></ul> | | 5 | Add `1(1/0)` to all friendly *Pious* units on the board. |
-| <ul><li>[x] Fortify </li></ul> | | 4 | Make a piece `invincible` for one ply. |
-| <ul><li>[x] Mind Control </li></ul> | | 10 | Take control of an enemy piece. |
+| <ul><li>[x] Fortify </li></ul> | | 2 | Make a piece `invincible` for one ply. |
+| <ul><li>[x] Mind Control </li></ul> | | 12 | Take control of an enemy piece. |
 | <ul><li>[x] Influence </li></ul> | | 1 | Gain an additional action on your next turn. |
 | <ul><li>[ ] Poison </li></ul> | | 1 | Choose a piece to poison. They will die in ten rounds. |
 | <ul><li>[ ] Antidote </li></ul> | | 1 | Remove *Poison* from a piece. |
