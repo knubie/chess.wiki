@@ -87,6 +87,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Pin </li></ul> | | 1 | Pin an opponent's piece. If it moves, draw three cards. |
 | <ul><li>[ ] Martyr </li></ul> | | 1 | Place a pawn on any square, it dies on your opponent's next turn. |
 | <ul><li>[x] Labor </li></ul> | | 4 | +2 actions. |
+| <ul><li>[x] Armory </li></ul> | | 3 | Units can now be placed on the first 3 rows. |
 
 
 ### Spartan Chess
