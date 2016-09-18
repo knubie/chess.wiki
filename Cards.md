@@ -70,7 +70,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[ ] Mount </li></ul> | | 3 | Choose a piece on the board to add `1(1/2)` movement to. |
 | <ul><li>[ ] Annoint </li></ul> | | 2 | Transform any friendly piece into a king. |
 | <ul><li>[ ] Spacetime rift </li></ul> | | 2 | Swap a friendly piece with any non-royal enemy piece. |
-| <ul><li>[ ] Refund </li></ul> | | 3 | Trash a card from your hand and gain its equivalent in gold. |
+| <ul><li>[ ] Refund </li></ul> | | 3 | Trash a card from your hand and gain 3 gold. |
 | <ul><li>[x] Steal </li></ul> | | 0 | Steal one gold, plus one gold per Thief you have in play. |
 | <ul><li>[ ] Deflation </li></ul> | | 5 | Reduce all the points in your hand by one. |
 | <ul><li>[ ] Stallion </li></ul> | | 3 | All friendly knights gain +1 step. |
@@ -85,11 +85,11 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 | <ul><li>[x] Influence </li></ul> | | 1 | Gain an additional action on your next turn. |
 | <ul><li>[ ] Poison </li></ul> | | 1 | Choose a piece to poison. They will die in ten rounds. |
 | <ul><li>[ ] Antidote </li></ul> | | 1 | Remove *Poison* from a piece. |
-| <ul><li>[ ] Pin </li></ul> | | 1 | Pin an opponent's piece. If it moves, draw three cards. |
+| <ul><li>[x] Pin </li></ul> | | 1 | Pin an opponent's piece. If it moves, draw three cards, gain 2 gold. |
 | <ul><li>[ ] Martyr </li></ul> | | 1 | Place a pawn on any square, it dies on your opponent's next turn. |
 | <ul><li>[x] Labor </li></ul> | | 4 | +2 actions. |
 | <ul><li>[ ] Armory </li></ul> | | 3 | Units can now be placed on the first 3 rows. |
-| <ul><li>[ ] Demolition </li></ul> | | 1 | Destroy a building, gain 3 gold. |
+| <ul><li>[x] Demolition </li></ul> | | 1 | Destroy a building, gain 3 gold. |
 
 
 ### Spartan Chess
