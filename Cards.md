@@ -58,6 +58,7 @@ The following pieces are provided with [movement notation](https://github.com/Ma
 |<ul><li>[ ] Troll Princess </li></ul> | `n(1/1), n(1/0)` | | 2 | When drafted, turn any adjacent piece into a frog. |
 |<ul><li>[ ] Martyr </li></ul> | `io2(1/0), o1(1/0) c1(1/1)` | | 2 | Gain 2 gold when this piece is captured. |
 |<ul><li>[ ] Scout </li></ul> | `io2(1/0), o2(1/0) 02(1/1)` | | 1 | Draw one card at the start of your turn if this piece is being attacked. |
+| <ul><li>[ ] Temple </li></ul> | `0(0/0)` | | 3 | Gain one action at the start of your turn. If captured, the captor draws 2 cards and gains 3 gold. |
 
 ## Action Card
 ---
